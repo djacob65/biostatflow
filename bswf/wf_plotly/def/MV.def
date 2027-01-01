@@ -1,0 +1,5 @@
+name=MV;language=R;label=Missing Values (Filtration);LAUNCH=1;gends=1
+varname=threshold;varvalue=0.67;varlabel=Threshold;vartype=num;option=;widget=text;ftest=1;values=8
+#varname=nbgroup;varvalue=0;varlabel=Group;vartype=num;option=;widget=text;values=8;joinprev=1;
+varname=remp_mean;varvalue=F;varlabel=Replace NA values by mean;vartype=num;option=;widget=radio;values=Yes:T,No:F;joinprev=1;
+varname=na_bio;varvalue=T;varlabel=Biological NA as zero;vartype=num;option=;widget=radio;values=Yes:T,No:F;joinprev=1;

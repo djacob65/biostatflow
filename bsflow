@@ -1,0 +1,75 @@
+#!/bin/bash
+MYDIR=`dirname $0` && [ ! `echo "$0" | grep '^\/'` ] && MYDIR=`pwd`/$MYDIR
+
+DEV=1
+DATADIR=/opt/data
+
+CMD=$1
+
+mkdir -p $DATADIR/sessions && chmod 777 $DATADIR/sessions
+mkdir -p $DATADIR/tmp && chmod 777 $DATADIR/tmp
+
+# bsflow
+BSFLOW_PORT=8080
+BSFLOW_IMAGE=bmplatform/biostatflow:latest
+BSFLOW_CONTAINER=bsflow
+BSFLOW_VOLS=
+
+# Customized parameter file
+BSFLOW_PAR="--env-file $MYDIR/etc/bsflow.conf"
+
+# Persistent sessions
+BSFLOW_VOLS="-v $DATADIR/sessions:/opt/data/sessions  $BSFLOW_VOLS"
+
+# Temporary sessions
+BSFLOW_VOLS="-v $DATADIR/tmp:/var/www/html/tmp $BSFLOW_VOLS"
+
+# Web app code
+[ $DEV -eq 1 ] && BSFLOW_VOLS="-v $MYDIR/www:/var/www/html $BSFLOW_VOLS"
+# Library of statistical analysis workflows
+[ $DEV -eq 1 ] && BSFLOW_VOLS="-v $MYDIR/bswf:/opt/data/bswf $BSFLOW_VOLS"
+
+usage() { echo "usage: sh $0 start|stop|restart|ps|build|push|pull|clean";  exit 1; }
+
+case "$CMD" in
+   start)
+        # run BSFLOW
+echo "BSFLOW_VOLS = $BSFLOW_VOLS"
+        sudo docker run -d $BSFLOW_PAR $BSFLOW_VOLS -p $BSFLOW_PORT:80 --name $BSFLOW_CONTAINER $BSFLOW_IMAGE
+        # show logs
+        sudo docker logs $BSFLOW_CONTAINER
+        ;;
+   stop)
+        sudo docker rm -f $BSFLOW_CONTAINER
+        ;;
+   restart)
+        ( sh $0 stop ; sh $0 start )
+        ;;
+   ps)
+        sudo docker ps | head -1
+        sudo docker ps | grep $BSFLOW_CONTAINER
+        ;;
+   shell)
+        # run BSFLOW
+        sudo docker run -it --rm  $BSFLOW_VOLS -p $BSFLOW_PORT:80 $BSFLOW_IMAGE /bin/bash
+        ;;
+   build)
+        ( cd $MYDIR;    sudo docker build -t $BSFLOW_IMAGE . )
+        ;;
+   buildblas)
+        ( cd $MYDIR;    sudo docker build --file Dockerfile.openblas -t $BSFLOW_IMAGE . )
+        ;;
+   pull)
+        sudo docker pull $BSFLOW_IMAGE
+        ;;
+   clean)
+        ( for d in $( ls $DATADIR/tmp/ ); do [ $(ls $DATADIR/tmp/$d/query/ | wc -l) -eq 0 ] && rm -rf $DATADIR/tmp/$d; done )
+        ls -l -t $DATADIR/tmp
+        ;;
+   purge)
+        rm -rf $DATADIR/tmp/*
+        ;;
+   *) usage
+      exit 2
+esac
+

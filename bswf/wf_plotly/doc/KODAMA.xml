@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="KODAMA (PLS-DA)">
+	<description>Knowledge Discovery by Accuracy Maximization_NL__NL_
+    KODAMA (Knowledge Discovery by Accuracy Maximization) is a learning algorithm for unsupervised/semi-supervised
+    feature extraction, specifically designed for analysing noisy and high-dimensional data sets.
+    The core idea of the original algorithm is to use an iteration procedure to produce a hypothetical 
+    classification through maximization of cross-validated predictive accuracy. _NL_
+    This procedure is repeated several times to average the effects owing to the randomness of the iterative procedure. After each run of the procedure, a classification vector with high cross-validated accuracy is obtained. _NL__NL_
+    The classifier implemented for the computation of cross-validated predictive accuracy is Partial Least Squares - Discriminant Analysis (PLS-DA)._NL__NL_
+    Ref:_NL_
+    * [Cacciatore, S. (2014), Knowledge discovery by accuracy maximization, PNAS|https://www.pnas.org/content/111/14/5117]_NL_
+    * [Cacciatore, S. (2017), KODAMA: an R package for knowledge discovery and data mining|http://europepmc.org/articles/PMC5408808]_NL_
+    * [R vignette |https://cran.r-project.org/web/packages/KODAMA/vignettes/KODAMA.pdf]_NL_
+    * Zerzucha and Walczak (2012) Concept of dissimilarity in data analysis, TrAC Trends in Analytical Chemistry, 
+      [doi:10.1016/j.trac.2012.05.005|https://www.sciencedirect.com/science/article/pii/S0165993612001859]
+    </description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>Factors</field>
+			<desc>Select the factors from which the analysis will be performed.</desc>
+			<example>Both</example>
+		</setting>
+		<setting>
+			<field>Nb Comp</field>
+			<desc>Number of components for the classifier - By default (auto), this number is equal to the number of levels of the factor.</desc>
+			<example>auto</example>
+		</setting>
+		<setting>
+			<field>Variable Ranking</field>
+			<desc>Extracts the variable ranking, i.e. a vector of values indicating the "importance" of each variable.  If "loadings" is chosen, 
+the average of the loading of the first component of PLS models based on the cross-validated accuracy maximized vector is computed. If  "kruskal.test" is chosen the average of minus logarithm of p-value of Kruskal-Wallis Rank Sum test is computed.</desc>
+			<example>Kruskal Test</example>
+		</setting>
+		<setting>
+			<field>Semi-supervised</field>
+			<desc>Supervised constraints can be imposed by linking samples in such a way that if one of them is changed the linked ones must change in the same way (i.e., they are forced to belong to the same class)._NL__NL_</desc>
+			<example>Yes</example>
+		</setting>
+	</helptable>
+</analysis>

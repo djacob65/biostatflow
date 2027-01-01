@@ -1,0 +1,21 @@
+name=filters;language=R;label=Conditional Filtering;gends=1
+
+varname=NEG1;varvalue=0;varlabel=Factor1;vartype=num;option=;widget=select;joinprev=0;values=:0,NOT:1
+varname=COND1;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=contain:0,equal:1;blockselect=1;
+varname=OP1;blockoption=1,0;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=OR:0,AND:1;blockoptend=1;
+varname=VAL1;varvalue=;varlabel=;vartype=string;option=;widget=text;joinprev=1;values=34
+
+varname=NEG2;varvalue=0;varlabel=Factor2;vartype=num;option=;widget=select;joinprev=0;values=:0,NOT:1
+varname=COND2;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=contain:0,equal:1;blockselect=2;
+varname=OP2;blockoption=2,0;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=OR:0,AND:1;blockoptend=1;
+varname=VAL2;varvalue=;varlabel=;vartype=string;option=;widget=text;joinprev=1;values=34
+
+varname=NEG3;varvalue=0;varlabel=Individual;vartype=num;option=;widget=select;joinprev=0;values=:0,NOT:1
+varname=COND3;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=contain:0,equal:1;blockselect=3;
+varname=OP3;blockoption=3,0;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=OR:0,AND:1;blockoptend=1;
+varname=VAL3;varvalue=;varlabel=;vartype=string;option=;widget=text;joinprev=1;values=32
+
+varname=NEG4;varvalue=0;varlabel=Variables;vartype=num;option=;widget=select;joinprev=0;values=:0,NOT:1
+varname=COND4;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=contain:0,equal:1;blockselect=4;
+varname=OP4;blockoption=4,0;varvalue=0;varlabel=;vartype=num;option=;widget=select;joinprev=1;values=OR:0,AND:1;blockoptend=1;
+varname=VAL4;varvalue=;varlabel=;vartype=string;option=;widget=text;joinprev=1;values=33

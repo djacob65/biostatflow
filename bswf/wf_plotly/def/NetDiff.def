@@ -1,0 +1,28 @@
+name=NetDiff;category=Network Graph;language=R;label=GGM Network Differences;include=libnet.R;LAUNCH=1;gends=0
+
+varname=TFAC;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;values=Both:0,Factor 1:1,Factor 2:2;
+varname=MODE;varvalue=1;varlabel=Comparison mode;vartype=num;option=;widget=select;joinprev=1;values=follow_level_order:0,each_level_with_others:1,each_level_with_a_ref:2;blockselect=1;
+varname=FAC1REF;blockoption=2;varvalue=;varlabel=Factor1 Ref;vartype=string;autocompletion=factor1;option=;widget=text;joinprev=0;values=10
+varname=FAC2REF;varvalue=;varlabel=Factor2 Ref;vartype=string;autocompletion=factor2;option=;widget=text;joinprev=1;values=10;blockoptend=1;
+
+varname=QVAL;varvalue=0.05;varlabel=FDR q-value;vartype=num;option=;widget=text;joinprev=0;values=4;
+varname=AVANCED;varvalue=0;varlabel=Advanced parameters;vartype=num;option=;widget=radio;joinprev=1;values=Yes:1,No:0;blockstart=1;
+varname=pBAYESFAC;varvalue=2;varlabel=Bayes factor;vartype=num;option=;widget=text;joinprev=0;values=4;
+varname=pALPHA;varvalue=0.1;varlabel=Alpha;vartype=num;option=;widget=text;joinprev=1;values=4;
+varname=pGAMMA;varvalue=1;varlabel=Gamma;vartype=num;option=;widget=text;joinprev=1;values=4;
+varname=pSIGMA;varvalue=2;varlabel=S.alpha;vartype=num;option=;widget=text;joinprev=1;values=4;
+varname=pTAU;varvalue=0.25;varlabel=S.beta;vartype=num;option=;widget=text;joinprev=1;values=4;
+varname=pSTEPS;varvalue=100;varlabel=Steps;vartype=num;option=;widget=text;joinprev=1;values=4;blockend=1;
+
+varname=assoc0;varvalue=0;varlabel=Use Associations;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=assocm;varvalue=0;varlabel=Merged Associations;vartype=num;option=;widget=select;joinprev=1;values=Yes:1,No:0;blockselect=3;
+varname=MAGGLO;blockoption=3,1;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;blockoptend=1;blockend=1;
+
+varname=varsel;varvalue=0;varlabel=Apply a variable reduction by One-way ANOVA;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=NMAX;varvalue=25;varlabel=Nb Max. Variable;vartype=num;option=;widget=text;joinprev=1;values=10;
+varname=PTYPE;varvalue=0;varlabel=;vartype=num;option=;widget=radio;joinprev=0;values=Parametric:0,Non-parametric (Kruskal Wallis):1
+varname=TCORR;varvalue=fdr;varlabel=Adjustment;vartype=string;option=;widget=select;joinprev=1;values=None:none,Holm:holm,Benjamini-Hochberg:BH,Benjamini-Yekutieli:BY,False Discovery Rate:fdr,Bonferroni:bonf;blockend=1;
+
+varname=LS;varvalue=2;varlabel=Label size;vartype=num;option=;joinprev=0;widget=select;values=2:2,4:4,6:6,8:8;
+varname=gravity;varvalue=1;varlabel=Graph gravity;vartype=num;option=;joinprev=1;widget=text;values=4;
+#varname=xmlOut;varvalue=0;varlabel=GraphML output;vartype=num;option=;widget=radio;joinprev=1;values=Yes:1,No:0;

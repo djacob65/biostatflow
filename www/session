@@ -1,0 +1,17 @@
+<?php
+
+# Nom du fichier: session.php
+# Auteur(s): D.JACOB 
+# Date: 07/06/2008
+# Copyright: (c) CBiB - 2008
+#
+session_start(); 
+
+date_default_timezone_set('Europe/Paris');
+ini_set('error_reporting', E_ALL & ~E_NOTICE);
+ini_set("include_path", ".:/usr/share/php");
+
+include ('stat/inc/config.inc');
+include ('stat/inc/main.inc');
+
+?>

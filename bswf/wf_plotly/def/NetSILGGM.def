@@ -1,0 +1,20 @@
+name=NetSILGGM;category=Network Graph;language=R;label=SILGGM Network;include=libnet.R;LAUNCH=1;gends=0
+
+varname=METH;varvalue=D-S_GL;varlabel=Method;vartype=string;option=;widget=select;joinprev=0;values=D-S_GL:D-S_GL,D-S_NW_SL:D-S_NW_SL,B_NW_SL:B_NW_SL;
+varname=lambdamode;varvalue=0;varlabel=lambda;vartype=num;option=;widget=radio;joinprev=1;values=Auto:0,User:1;blockstart=1;
+varname=lambdaval;varvalue=0.3;varlabel=;vartype=num;option=;widget=text;joinprev=1;values=4;blockend=1;
+varname=QVAL;varvalue=0.05;varlabel=FDR q-value;vartype=num;option=;widget=text;joinprev=1;values=4;
+
+varname=TSET;varvalue=alllevels;varlabel=Applies;vartype=string;option=;widget=select;joinprev=0;values=on all levels:alllevels,by level:bylevel;blockselect=1;
+varname=TFAC;blockoption=bylevel;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;joinprev=1;values=Both:0,Factor 1:1,Factor 2:2;blockoptend=1;
+
+varname=assoc1;varvalue=0;varlabel=Use merged associations;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;
+
+varname=varsel;varvalue=0;varlabel=Apply a variable reduction by One-way ANOVA;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=TFAC2;blockoption=alllevels;varvalue=1;varlabel=Factor;vartype=num;option=;widget=radio;joinprev=1;values=Factor 1:1,Factor 2:2;blockoptend=1;
+varname=NMAX;varvalue=25;varlabel=Nb Max. Variable;vartype=num;option=;widget=text;joinprev=1;values=10;
+varname=PTYPE;varvalue=0;varlabel=;vartype=num;option=;widget=radio;joinprev=0;values=Parametric:0,Non-parametric (Kruskal Wallis):1
+varname=TCORR;varvalue=fdr;varlabel=Adjustment;vartype=string;option=;widget=radio;joinprev=1;values=None:none,False Discovery Rate:fdr,Bonferroni:bonf;blockend=1;
+
+varname=LS;varvalue=2;varlabel=Label size;vartype=num;option=;joinprev=0;widget=select;values=2:2,4:4,6:6,8:8;
+varname=gravity;varvalue=1;varlabel=Graph gravity;vartype=num;option=;joinprev=1;widget=text;values=4;

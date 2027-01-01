@@ -1,0 +1,18 @@
+name=AOVPCA;category=Multivariate;language=R;label=ANOVA-PCA;LAUNCH=1;gends=0
+
+varname=scale;varvalue=0;varlabel=Scale;vartype=num;option=;widget=radio;values=Yes:1,No:0;
+varname=resplot;varvalue=1;varlabel=Residuals QQ-Plot;vartype=num;option=;widget=radio;joinprev=1;values=Yes:1,No:0;
+
+varname=assoc0;varvalue=0;varlabel=Use Associations;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=assocm;varvalue=0;varlabel=Merged Associations;vartype=num;option=;widget=select;joinprev=1;values=Yes:1,No:0;blockselect=1;
+varname=clcontour;blockoption=1,0;varvalue=ellipse;varlabel=Contour type;vartype=string;option=;widget=select;joinprev=1;values=None:none,Filled_Ellipse:ellipse,Ellipse:ellipse2,Polygon:polygon,Star:star;blockoptend=1;
+varname=MAGGLO;blockoption=1,1;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;
+varname=assoc3;varvalue=1;varlabel=Highlights clusters;vartype=num;option=;widget=select;joinprev=1;values=Yes:1,No:0;blockoptend=1;
+varname=fsize;varvalue=3;varlabel=Font size;vartype=num;option=;widget=select;joinprev=1;values=1:1,2:2,3:3,4:4,5:5,6:6;blockend=1;
+
+varname=glabels;varvalue=0;varlabel=Labels on Score graphs;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;
+varname=gcontour;varvalue=ellipse;varlabel=Contour type;vartype=string;option=;widget=select;joinprev=1;values=None:none,Filled_Ellipse:ellipse,Ellipse:ellipse2,Polygon:polygon;blockselect=2;blocktags=no,yes,yes,no;
+varname=cellipse;blockoption=2,yes;varvalue=0.95;varlabel=Confidence level;vartype=num;option=;widget=text;joinprev=1;values=2;blockoptend=1;blockend=1;
+varname=psize;varvalue=2;varlabel=Point size;vartype=num;option=;widget=select;joinprev=1;values=1:1,2:2,3:3,4:4;
+
+

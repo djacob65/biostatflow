@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="Two-way ANOVA">
+	<description>Analysis of two factors. See [Two-way Anova|http://en.wikipedia.org/wiki/Two-way_analysis_of_variance]</description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>P_value</field>
+			<desc>Choose the p-value threshold (statistical significance) 
+			from which if equal or lower, we can reject the null hypothesis (i.e no difference)_NL_
+			See [P-value|http://en.wikipedia.org/wiki/P-value]</desc>
+			<example>0.05 by default</example>
+		</setting>
+		<setting>
+			<field>Nb Max. Variable</field>
+			<desc>corresponds to the maximum number of selected variables with the p-value equal or lower than the threshold</desc>
+			<example>50 by default</example>
+		</setting>
+		<setting>
+			<field>Adjustment</field>
+			<desc>Adjust (or not) p-values using one method among: none, bonferroni, False Discovery Rate or Holm.
+			See [here|http://rstudio-pubs-static.s3.amazonaws.com/5615_fafee99111794571a0764cbe99c5434a.html].
+			</desc>
+			<example>"False Discovery Rate" by default</example>
+		</setting>
+	</helptable>
+</analysis>

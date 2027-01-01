@@ -1,0 +1,5 @@
+name=whisker2;category=Univariate;language=R;label=WHISKER PLOT;LAUNCH=0;gends=0;reset=0;
+varname=TFAC;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;values=Both:0,Factor 1:1,Factor 2:2;
+varname=TYPEVAR;varvalue=0;varlabel=Use Associations;vartype=string;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=MAGGLO;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;blockend=1;
+varname=PARVAL;varvalue=;varlabel=Variable;vartype=string;autocompletion=features;option=;widget=text;ftest=1;joinprev=1;values=10;

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="Statistical Inference in Large-scale (GGM) Network">
+	<description>SILGGM (Statistical Inference of Large-scale Gaussian Graphical Model) allows user to analyze a large-scale variable-variable network based on Gaussian graphical model (GGM)._NL_
+It includes four main approaches in statistical inference of high-dimensional GGM, and provides statistically efficient inference on both individual variable pair and whole-scale variable pairs._NL__NL_
+5 methods divided into 2 classes_NL_
+* bivariate nodewise scaled Lasso (B_NW_SL), de-sparsified nodewise scaled Lasso (D-S_NW_SL), de-sparsified graphical Lasso (D-S_GL), _NL_
+* and GGM estimation with false discovery rate (FDR) control using scaled Lasso (GFC_SL) or Lasso (GFC_L)._NL__NL_
+
+    Ref: Zhang R, Ren Z, Chen W (2018) SILGGM: An extensive R package for efficient statistical inference in large-scale gene networks. PLoS Comput Biol 14(8): e1006369. [doi:10.1371/journal.pcbi.1006369|https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006369]
+    </description>
+	<helptable></helptable>
+</analysis>

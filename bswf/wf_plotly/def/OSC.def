@@ -1,0 +1,22 @@
+name=OSC;category=Multivariate;language=R;label=OSC-PLS;LAUNCH=1;gends=0
+
+varname=TFAC;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;joinprev=0;values=Both:0,Factor 1:1,Factor 2:2;
+
+varname=fncomp;varvalue=0;varlabel=Nb. Comp. Cutoff;vartype=num;option=;widget=select;joinprev=0;values=auto:0,user:1;blockselect=1;
+varname=uncomp;blockoption=1;varvalue=10;varlabel=Nb. Comp;vartype=num;option=;widget=text;joinprev=1;values=2;blockoptend=1;
+
+varname=METH;varvalue=CV;varlabel=Cross-Validation;vartype=string;option=;widget=select;joinprev=0;values=K-Fold:CV,LOO:LOO;blockselect=1;
+varname=NFOLD;blockoption=CV;varvalue=10;varlabel=Partitions (K);vartype=num;option=;widget=text;joinprev=1;values=2;blockoptend=1;
+varname=NLOOP;varvalue=20;varlabel=Permutations for testing;vartype=num;option=;widget=text;joinprev=1;values=2;
+
+varname=assoc0;varvalue=0;varlabel=Use Associations;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=assocm;varvalue=0;varlabel=Merged Associations;vartype=num;option=;widget=select;joinprev=1;values=Yes:1,No:0;blockselect=1;
+varname=clcontour;blockoption=1,0;varvalue=polygon;varlabel=Contour type;vartype=string;option=;widget=select;joinprev=1;values=None:none,Filled_Ellipse:ellipse,Ellipse:ellipse2,Polygon:polygon,Star:star;blockoptend=1;
+varname=MAGGLO;blockoption=1,1;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;
+varname=assoc3;varvalue=1;varlabel=Highlights clusters;vartype=num;option=;widget=select;joinprev=1;values=Yes:1,No:0;blockoptend=1;
+varname=fsize;varvalue=3;varlabel=Font size;vartype=num;option=;widget=select;joinprev=1;values=1:1,2:2,3:3,4:4,5:5,6:6;blockend=1;
+
+varname=glabels;varvalue=0;varlabel=Labels on Score graphs;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;
+varname=gcontour;varvalue=ellipse;varlabel=Contour type;vartype=string;option=;widget=select;joinprev=1;values=None:none,Filled_Ellipse:ellipse,Ellipse:ellipse2,Polygon:polygon;blockselect=2;blocktags=no,yes,yes,no;
+varname=cellipse;blockoption=2,yes;varvalue=0.95;varlabel=Confidence level;vartype=num;option=;widget=text;joinprev=1;values=2;blockoptend=1;blockend=1;
+varname=psize;varvalue=2;varlabel=Point size;vartype=num;option=;widget=select;joinprev=1;values=1:1,2:2,3:3,4:4;

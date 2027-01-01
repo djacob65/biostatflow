@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="PCA">
+	<description>Multidimensional scaling (MDS) is a means of visualizing the level of similarity of individual cases of a dataset._NL_
+    It refers to a set of related ordination techniques used in information visualization, in particular to display the information contained in a [distance matrix|https://www.rdocumentation.org/packages/amap/versions/0.8-16/topics/Dist].
+    It is a form of non-linear dimensionality reduction._NL_
+    An MDS algorithm aims to place each object in N-dimensional space such that the between-object distances are preserved as well as possible. _NL_
+    Each object is then assigned coordinates in each of the N dimensions. The number of dimensions of an MDS plot N can exceed 2 and is specified a priori. Choosing N=2 optimizes the object locations for a two-dimensional scatterplot._NL_
+See [Multidimensional scaling|https://en.wikipedia.org/wiki/Multidimensional_scaling]</description>
+	<helptable>	</helptable>
+</analysis>

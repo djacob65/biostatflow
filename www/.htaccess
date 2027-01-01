@@ -1,0 +1,67 @@
+Options FollowSymLinks Includes MultiViews SymLinksIfOwnerMatch
+
+<Files *>
+  Order allow,deny
+  Deny from all
+</Files>
+
+<Files ~ "^$">
+  Order allow,deny
+  allow from all
+  ForceType application/x-httpd-php
+</Files>
+
+# PHP Scripts
+<Files ~ "\.php$">
+  Order allow,deny
+  allow from all
+  AcceptPathInfo On
+  ForceType application/x-httpd-php
+</Files>
+
+# Others Scripts
+<Files ~ "\.(css|js|pdf|csv|html|svg|htm)$">
+  Order allow,deny
+  allow from all
+  AcceptPathInfo Off
+</Files>
+
+# PDF, XML & Images
+<Files ~ "\.(jpg|gif|png|ico|xml|xsl)$">
+  Order allow,deny
+  allow from all
+  AcceptPathInfo Off
+</Files>
+
+# Index
+<Files ~ "^(view|session|index.php)">
+  Order allow,deny
+  allow from all
+  AcceptPathInfo On
+  ForceType application/x-httpd-php
+</Files>
+
+AddType text/html .php
+DirectoryIndex index.php
+
+ErrorDocument 403 /biostatflow/view
+
+AddDefaultCharset UTF-8
+
+# PHP error handling for development servers
+php_flag register_globals on
+php_flag display_startup_errors off
+php_flag display_errors on
+php_flag html_errors on
+php_flag log_errors on
+php_flag ignore_repeated_errors off
+php_flag ignore_repeated_source off
+php_flag report_memleaks on
+php_flag track_errors on
+php_value upload_max_filesize 100M
+php_value post_max_size 100M
+php_value docref_root 0
+php_value docref_ext 0
+php_value error_reporting -1
+php_value log_errors_max_len 0
+php_value error_log  /opt/data/tmp/php.log

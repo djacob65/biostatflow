@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="HCA">
+	<description>Hierarchical Cluster Analysis:_NL_
+	* These are all non-hypothesis techniques. _NL_
+	* Clustering is achieved on the basis of a defined or measured 'distance' or 'similarity' between individuals / objects._NL_
+	* Those objects with a high degree of 'similarity' will be placed in the same 'cluster'._NL_
+	* Those items that appear 'distant' or dissimilar from the first group will be placed in another cluster._NL_
+	* Eventually all individuals / objects will be allocated to a cluster. The effect is to produce a hierarchy of _NL_
+	clusters and these can be represented by a dendrogram._NL_
+	* See [Hierarchical clustering|http://en.wikipedia.org/wiki/Hierarchical_clustering]</description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>Distance</field>
+			<desc>Measure of dissimilarity between sets of observations</desc>
+			<example>Euclidian (by default)</example>
+		</setting>
+		<setting>
+			<field>Agglomeration Method</field>
+			<desc>Function of the pairwise distances between observations</desc>
+			<example>Average (by default)</example>
+		</setting>
+		<setting>
+			<field>Reverse HeatMap</field>
+			<desc>By default, for the representation of the HeatMap, the samples are in the height direction, 
+			the variables in the direction of the width. You can reverse the Heat Map by checking this option at Yes</desc>
+			<example>No (by default)</example>
+		</setting>
+	</helptable>
+</analysis>

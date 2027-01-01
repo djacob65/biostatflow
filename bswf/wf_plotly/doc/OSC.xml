@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="OSC">
+	<description>Beacause Partial Least Squares Projections to Latent Structures (PLS) has problems in dealing 
+	with strong and structured noise in the descriptor matrix X, the Orthogonal Signal Correction (OSC) filters
+	can be used to remove structured Y-orthogonal variation from X._NL__NL_
+		See [Chemometrics with R|https://link.springer.com/book/10.1007%2F978-3-642-17841-2] , especially chapters 8(PLSR), 9(Validation) and 11(OSC) and 
+        [Westerhuis et al 2007 Assessment of PLSDA cross validation|https://www.researchgate.net/publication/226454437_Assessment_of_PLSDA_cross_validation]_NL__NL_
+    See also the [R manual pages|https://cran.r-project.org/web/packages/pls/pls.pdf]
+	</description>
+	<helptable></helptable>
+</analysis>

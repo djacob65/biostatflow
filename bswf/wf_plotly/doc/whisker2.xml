@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="Whisker-Plot">
+	<description>Box Plot / Whisker plot analysis. Analyse only one variable at time.
+	See [Box_plot|http://en.wikipedia.org/wiki/Box_plot]</description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>Factors</field>
+			<desc>Select the factors from which the analysis will be performed.</desc>
+			<example>Both</example>
+		</setting>
+		<setting>
+			<field>Variable</field>
+			<desc>Name the variable that will be analyzed for the box plot._NL_
+			Note: It is an autocompletion field. It means that if you press the first character, a dropdown box will appear, 
+			only if that corresponds to one or more names of the available variables; otherwise no dropdown box appears.</desc>
+			<example>For example, this could be a spot number.)</example>
+		</setting>
+	</helptable>
+</analysis>

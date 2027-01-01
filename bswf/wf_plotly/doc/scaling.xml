@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="Scaling">
+	<description>Data scaling, using different methods and the possibility to use the log2 or log10 transformation.</description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>Logarithmic transformation</field>
+			<desc>Select the logarithmic transformation to use on the matrix.</desc>
+			<example>None (by default)</example>
+		</setting>
+		<setting>
+			<field>Method</field>
+			<desc>Select the scaling method to use on the matrix._NL_
+			See [Table 1|https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-7-142/tables/1] in BMC Genomics 2006, 7:142 doi:10.1186/1471-2164-7-142</desc>
+			<example>
+				Zscore (by default)
+			</example>
+		</setting>
+	</helptable>
+</analysis>

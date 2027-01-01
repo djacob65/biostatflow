@@ -1,0 +1,20 @@
+name=split;language=R;label=Split Names;gends=1
+
+varname=NREP;varvalue=0;varlabel=Samples;vartype=num;option=;widget=select;values=Factor1:1,Factor2:2,Samples:0
+varname=SEP3;varvalue=;varlabel=Separator;vartype=string;option=;widget=text;joinprev=1;values=1
+varname=FIELD3;varvalue=;varlabel=FIELDS;vartype=list;option=;widget=text;joinprev=1;values=1
+varname=NAME3;varvalue=;varlabel=Rename as;vartype=string;option=;widget=text;joinprev=1;values=15
+
+varname=NFAC1;varvalue=1;varlabel=Factor1;vartype=num;option=;widget=select;values=Factor1:1,Factor2:2,Samples:0
+varname=SEP1;varvalue=;varlabel=Separator;vartype=string;option=;widget=text;joinprev=1;values=1
+varname=FIELD1;varvalue=;varlabel=FIELDS;vartype=list;option=;widget=text;joinprev=1;values=1
+varname=NAME1;varvalue=;varlabel=Rename as;vartype=string;option=;widget=text;joinprev=1;values=15
+
+varname=NFAC2;varvalue=2;varlabel=Factor2;vartype=num;option=;widget=select;values=Factor1:1,Factor2:2,Samples:0
+varname=SEP2;varvalue=;varlabel=Separator;vartype=string;option=;widget=text;joinprev=1;values=1
+varname=FIELD2;varvalue=;varlabel=FIELDS;vartype=list;option=;widget=text;joinprev=1;values=1
+varname=NAME2;varvalue=;varlabel=Rename as;vartype=string;option=;widget=text;joinprev=1;values=15
+
+varname=NVAR;varvalue=0;varlabel=Variables;vartype=num;option=;widget=;values=0
+varname=SEP4;varvalue=;varlabel=Separator;vartype=string;option=;widget=text;joinprev=1;values=1
+varname=FIELD4;varvalue=;varlabel=FIELDS;vartype=list;option=;widget=text;joinprev=1;values=1

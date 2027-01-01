@@ -1,0 +1,17 @@
+name=VOLCANO;category=Univariate;language=R;label=VOLCANO-PLOT;LAUNCH=0;gends=0
+
+varname=PTYPE;varvalue=0;varlabel=Test Type;vartype=num;option=;widget=radio;values=t-test :0,wilcoxon-test:1
+
+varname=TFAC;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;values=Both:0,Factor 1:1,Factor 2:2;
+varname=FAC1REF;varvalue=;varlabel=Factor1 Ref;vartype=string;autocompletion=factor1;option=;widget=text;joinprev=1;values=10
+varname=FAC2REF;varvalue=;varlabel=Factor2 Ref;vartype=string;autocompletion=factor2;option=;widget=text;joinprev=1;values=10
+
+varname=PVAL;varvalue=0.05;varlabel=P_value threshold;vartype=num;option=;widget=text;joinprev=0;values=10
+varname=TCORR;varvalue=none;varlabel=Ajustment;vartype=string;option=;widget=select;joinprev=1;values=None:none,Holm:holm,Benjamini-Hochberg:BH,Benjamini-Yekutieli:BY,False Discovery Rate:fdr,Bonferroni:bonf;
+
+varname=FOLD;varvalue=1.2;varlabel=Fold threshold;vartype=num;option=;widget=text;joinprev=0;values=10
+
+varname=assoc1;varvalue=0;varlabel=Use Associations;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=assocm;varvalue=1;varlabel=Merged Associations;vartype=num;option=;widget=radio;joinprev=1;values=Yes:1,No:0;blockend=1;blockstart=1;
+varname=MAGGLO;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;blockend=1;
+

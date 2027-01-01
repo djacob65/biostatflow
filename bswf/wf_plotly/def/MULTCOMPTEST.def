@@ -1,0 +1,17 @@
+name=MULTCOMPTEST;category=Univariate;language=R;label=Mean Comparison Test;LAUNCH=0;gends=0
+varname=PTYPE;varvalue=0;varlabel=Test Type;vartype=num;option=;widget=radio;values=t-test :0,wilcoxon-test:1
+varname=PAIRED;varvalue=0;varlabel=paired;vartype=num;option=;widget=radio;joinprev=1;values=Yes:1,No:0
+
+varname=assoc1;varvalue=0;varlabel=Use Associations Labels;vartype=num;option=;widget=radio;joinprev=0;values=Yes:1,No:0;blockstart=1;
+varname=MAGGLO;varvalue=mean;varlabel=Merging method;vartype=string;option=;widget=select;joinprev=1;values=Mean:mean,Median:median;blockend=1;
+
+varname=TFAC;varvalue=0;varlabel=Factors;vartype=num;option=;widget=radio;values=Both:0,Factor 1:1,Factor 2:2
+varname=PVAL;varvalue=0.05;varlabel=P_value;vartype=num;option=;widget=text;ftest=1;joinprev=1;values=10
+varname=NMAX;varvalue=50;varlabel=Nb Max. Variable;vartype=num;option=;widget=text;ftest=1;joinprev=1;values=10
+
+varname=TCORR;varvalue=fdr;varlabel=Adjustment;vartype=string;option=;widget=select;joinprev=0;values=None:none,Holm:holm,Benjamini-Hochberg:BH,Benjamini-Yekutieli:BY,False Discovery Rate:fdr,Bonferroni:bonf;
+
+varname=NONE;varvalue=0;varlabel=Graphics;joinprev=0;
+varname=sortbyname;varvalue=0;varlabel=Boxplots with variables sorted by;vartype=num;option=;widget=radio;joinprev=1;values=p-value:0,Name:1
+varname=NBCOL;varvalue=5;varlabel=Nb Column;vartype=num;option=;widget=select;joinprev=1;values=2:2,3:3,4:4,5:5;
+varname=FSIZE;varvalue=11;varlabel=Font size;vartype=num;option=;widget=select;joinprev=1;values=9:9,10:10,11:11,12:12;

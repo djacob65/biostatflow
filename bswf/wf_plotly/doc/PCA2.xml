@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE analysis>
+<analysis name="PCA">
+	<description>Principal component analysis (PCA) is a mathematical procedure _NL_
+that uses an orthogonal transformation to convert a set of observations _NL_
+of possibly correlated variables into a set of values of linearly_NL_
+uncorrelated variables called principal components. See [PCA|http://en.wikipedia.org/wiki/Principal_component_analysis]</description>
+	<helptable>
+		<setting>
+			<field>Launch</field>
+			<desc>Field indicating whether you want to execute this analysis in the workflow (checked) or not (unchecked).</desc>
+			<example></example>
+		</setting>
+		<setting>
+			<field>Scale</field>
+			<desc>Indicates whether the variables should be scaled to have unit variance before the analysis takes place.</desc>
+			<example>No by default (done in a previous step)</example>
+		</setting>
+		<setting>
+			<field> Labels on Score graphs:</field>
+			<desc>Indicates whether the samples labels should be put in the Score plot.</desc>
+			<example>Yes (by default)</example>
+		</setting>
+		<setting>
+			<field>Samples within ellipses</field>
+			<desc>Indicates whether ellipses should be drawn in the Scores plot around samples from the same factorial group.</desc>
+			<example>No (by default)</example>
+		</setting>
+	</helptable>
+</analysis>
