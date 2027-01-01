@@ -5,7 +5,7 @@
 * site pages : gh-pages branch
 
 
-Site web : https://inrae.github.io/biostatflow
+Site web : https://djacob65.github.io/biostatflow/
 
 ------
 
