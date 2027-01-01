@@ -1,6 +1,0 @@
-name=scaling;language=R;label=Scaling;gends=1
-varname=TRANS;varvalue=0;varlabel=Transformation;vartype=num;option=;widget=radio;values=None:0,Cube Root:1,log2:2,log10:10,log10+1:11
-varname=method;varvalue=Zscore;varlabel=Scaling Method;vartype=string;option=;widget=radio;values=Centering:Centering,Autoscaling:Zscore,Pareto:Pareto,Vast:Vast,Range:Range,Level:Level,L1:L1,L2:L2,none:NULL
-varname=GRAPH;varvalue=1;varlabel=QQ-plot && Kernel Density;vartype=num;option=;widget=radio;values=no:0,yes:1
-#varname=CV;varvalue=0;varlabel=Quartile coefficient of dispersion;vartype=num;option=;joinprev=1;widget=radio;values=no:0,yes:1
-varname=LS;varvalue=2;varlabel=Label size;vartype=num;option=;joinprev=1;widget=select;values=1:1,2:2,4:4,6:6,8:8;

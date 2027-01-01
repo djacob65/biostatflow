@@ -1,2 +1,0 @@
-name=impute;language=R;label=Missing Values (Imputation);LAUNCH=1;gends=1
-varname=method;varvalue=NIPALS;varlabel=Method;vartype=string;option=-n;widget=radio;values=KNN:knn,PPCA:PPCA,BPCA:BPCA,NIPALS:NIPALS,svdImpute:svdImpute;
